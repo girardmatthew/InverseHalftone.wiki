@@ -122,14 +122,21 @@ Spyder3 will help debug any problem you may run into, and you can use import pdb
 
 _a_) The directory where you place the halftone images that you want the algorithm to learn from is at:
 /home/matthew/InverseHalftone/Train_mode/input/train/raw/
+
 _b_) The directory where you put in the normal images before they go through a halftoning process or the sharper images is at:
 /home/matthew/InverseHalftone/Train_mode/input/train/target/
 (That is to say we want the algorithm to take the halftone images in raw and learn how to become the normal images in target)
+
 _c_) After training the model the algorithm in the Train_mode directory automatically uses that model to invert the halftone images you place in:
+
 /home/matthew/InverseHalftone/Train_mode/input/val/raw/
+
 And when done processing them output them to 
+
 /home/matthew/InverseHalftone/Train_mode/output/
+
 The trained model is stored in:
+
 home/matthew/InverseHalftone/Train_mode/model/
 
 **23rd**) There is already a trained model in the Test_mode directory, but you can copy over the model you train by deleting the files in:
