@@ -9,3 +9,28 @@
 https://www.ssh.com/ssh/putty/windows
 https://winscp.net/eng/docs/guides
 https://www.uky.edu/its/phone-internet-services/connecting-vpn
+
+**4th**) On your home computer setup a directory for transferring the downloaded InverseHalftone algorithm.
+
+5th) On putty navigate to the project space on the LCC cluster. For example, mine is located at: 
+
+/project/dllau_uksr/
+
+6th) Make directory for your user id, for instance:
+
+/project/dllau_uksr/mbgi222
+
+7th) Go to that directory, for instance:
+
+$ cd /project/dllau_uksr/mbgi222
+
+8th) Make a directory for anaconda and your experiments. I made 4 directories for 4 experiments, and 1 directory for anaconda using the following commands.
+
+$ mkdir myconda
+$ mkdir InverseHalftoneExp1
+$ mkdir InverseHalftoneExp2
+$ mkdir InverseHalftoneExp3
+$ mkdir InverseHalftoneExp4
+
+9th) 
+
