@@ -36,5 +36,18 @@ $ mkdir InverseHalftoneExp4
 
 $ cd /project/dllau_uksr/mbgi222/myconda
 
+**10th**) Double check the available modules on the cluster using the following command:
+
+$ module avail
+
+**11th**) You should see a ccs/Miniconda3 module near the top of the list of /opt/ohpc/pub/modulefiles. If not a different version of anaconda will suffice, and you can contact the folks at LCC for suggestions.
+
+**12th**) Miniconda or some version of anaconda should be available. From **within your myconda directory** input the following commands:
+
+$ module load ccs/Miniconda3
+$ conda config --add channels defaults
+$ conda config --add channels bioconda
+$ conda config --add channels conda-forge
+
 
 
