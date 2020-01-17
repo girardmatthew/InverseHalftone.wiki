@@ -52,5 +52,20 @@ $ conda config --add channels bioconda
 
 $ conda config --add channels conda-forge
 
+**13th**) You should have a home directory. If you don't know what that is then you must have skipped the 2nd step. Your home directory will look something like:
+
+/home/mbgi222
+
+Go to that home directory using the following command:
+
+$cd /home/mbgi222
+
+Then link your myconda directory using a command similar to:
+
+$ln -s /project/dllau_uksr/mbgi222/myconda .conda
+
+The only difference will be you will use the directory you just created in the 8th step.
+
+
 
 
