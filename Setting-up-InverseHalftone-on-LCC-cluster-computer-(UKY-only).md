@@ -140,7 +140,36 @@ and
 
 SBATCH --mail-user your.name@uky.edu   # Where email is sent to (optional)
 
-For time, 120:00:00 is 5 days or 5*24=120 which is within the time limit for the node CAS48M192_M. For ntasks that is the number of cores available to the available node you found using sinfo which CAS48M192_M has 48 cores available (you can tell this by the first number in the name CAS**48**M192_M. All of this information should have been learned in the 2nd step. The included submit.sh file should act as a guide.
+For time, 120:00:00 is 5 days or 5*24=120 which is within the time limit for the node CAS48M192_M. For ntasks that is the number of cores available to the available node you found using sinfo which CAS48M192_M has 48 cores available.
+
+Note: you can tell this by the first number in the name CAS**48**M192_M.
+
+All of this information should have been learned in the 2nd step. The included submit.sh file should act as a guide.
+
+**19th**) Go to the Experiment you want to run, for example:
+
+$ cd Experiment1
+
+**20th**) After insuring that it is properly linked to the correct project experiment, that you've placed the updated submit.sh file in the folder and there is a tensorflow.yml file in the folder from steps 17 and 18. Use the following command:
+
+$ sbatch submit.sh
+
+**21st**) An err file and output file should print to the directory. For example, I just ran an experiment and the following files were printed to my directory:
+
+slurm-250701.out
+slurm-250701.err
+
+slurm-250701.out is the program output such as epoch status and any debug info you add. slurm-250701.err is the error output you will use to debug.
+
+**22nd**) Your model, graph and output for each experiment should go to the directory you setup. For experiment 1 the following 3 folders are generated in my home experiment directories:
+
+/home/mbgi222/Experiment1/graph
+/home/mbgi222/Experiment1/model
+/home/mbgi222/Experiment1/output
+
+The validated pictures will be in /home/mbgi222/Experiment1/output and the model will be in /home/mbgi222/Experiment1/model. You can move the model into your experiment Test_mode directories after training.
+
+
 
 
 
