@@ -12,15 +12,15 @@ https://www.uky.edu/its/phone-internet-services/connecting-vpn
 
 **4th**) On your home computer setup a directory for transferring the downloaded InverseHalftone algorithm.
 
-5th) On putty navigate to the project space on the LCC cluster. For example, mine is located at: 
+**5th**) On putty navigate to the project space on the LCC cluster. For example, mine is located at: 
 
 /project/dllau_uksr/
 
-6th) Make directory for your user id, for instance:
+**6th**) Make directory for your user id, for instance:
 
 /project/dllau_uksr/mbgi222
 
-7th) Go to that directory, for instance:
+**7th**) Go to that directory, for instance:
 
 $ cd /project/dllau_uksr/mbgi222
 
@@ -32,5 +32,9 @@ $ mkdir InverseHalftoneExp2
 $ mkdir InverseHalftoneExp3
 $ mkdir InverseHalftoneExp4
 
-9th) 
+**9th**) Go into the myconda directory, for example:
+
+$ cd /project/dllau_uksr/mbgi222/myconda
+
+
 
