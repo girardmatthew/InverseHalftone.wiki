@@ -45,8 +45,11 @@ $ module avail
 **12th**) Miniconda or some version of anaconda should be available. From **within your myconda directory** input the following commands:
 
 $ module load ccs/Miniconda3
+
 $ conda config --add channels defaults
+
 $ conda config --add channels bioconda
+
 $ conda config --add channels conda-forge
 
 
