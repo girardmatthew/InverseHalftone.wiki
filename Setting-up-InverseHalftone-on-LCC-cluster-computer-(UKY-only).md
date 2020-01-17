@@ -100,9 +100,50 @@ The only difference will be you will use the directories you just created in the
 
 **14th**) Move the InverseHalftone algorithm setup from [here](https://github.com/GirardMatthew23/InverseHalftone/wiki/Setting-up-InverseHalftone-on-Virtual-Box) into your transferring directory you were supposed to setup in the 4th step.
 
-**15th**) If you're unsure how to use WinSCP then you skipped the 3rd step. You'll need to know how to use that. Boot up WinSCP, sign on to your LCC account at lcc.uky.edu on port 22 after signing in to the UKY vpn using Cisco, on your PC side navigate to your InverseHalftone transferring folder, and on the cluster side navigate to your project experiments (i.e. /project/dllau_uksr/mbgi222/InverseHalftoneExp1). 
+**15th**) If you're unsure how to use WinSCP then you skipped the 3rd step. You'll need to know how to use that. Boot up WinSCP, sign on to your LCC account at lcc.uky.edu on port 22 after signing in to the UKY vpn using Cisco, on your PC side navigate to your InverseHalftone transferring folder, and on the cluster side navigate to your project experiments (i.e. /project/dllau_uksr/mbgi222/InverseHalftoneExp1, /project/dllau_uksr/mbgi222/InverseHalftoneExp1, etc). 
 
 **16th**) After moving your experiments onto the cluster you will have to redo steps 9-24 from [here](https://github.com/GirardMatthew23/InverseHalftone/wiki/Setting-up-InverseHalftone-on-Virtual-Box).
+
+**17th**) Move the tensorflow.yml into each experiment directory using WinSCP (i.e. /home/mbgi222/Experiment1, /home/mbgi222/Experiment2, etc).
+
+**18th**) Add a submit.sh file into the appropriate experiment directory. Update them appropriately for the directory. For example, if you're running Experiment1 for InverseHalftoneExp1 use the following at the bottom:
+
+python3 /home/mbgi222/Experiment1/.InverseHalftoneExp1/Test_mode/main.py
+
+If you're running Experiment2 for InverseHalftoneExp2 use the following at the bottom:
+
+python3 /home/mbgi222/Experiment2/.InverseHalftoneExp2/Test_mode/main.py
+
+I've included a sample submit.sh file.
+
+**19th**) Use sinfo command to find an idle node update the following lines in submit.sh appropriately, for example:
+
+$ sinfo
+
+I see that CAS48M192_M has an idle node so I update the following in submit.sh
+
+SBATCH --time 120:00:00     # Time limit for the job (REQUIRED) 
+
+and
+
+SBATCH --nodes=1        # Number of nodes to allocate
+
+and
+
+SBATCH --partition=CAS48M192_M     # Partition/queue to run the job in. (REQUIRED)
+
+and
+
+SBATCH -A col_dllau_uksr  # Project allocation account name (REQUIRED)
+
+and 
+
+SBATCH --mail-user your.name@uky.edu   # Where email is sent to (optional)
+
+For time, 120:00:00 is 5 days or 5*24=120 which is within the time limit for the node CAS48M192_M. For ntasks that is the number of cores available to the available node you found using sinfo which CAS48M192_M has 48 cores available (you can tell this by the first number in the name CAS**48**M192_M. All of this information should have been learned in the 2nd step. The included submit.sh file should act as a guide.
+
+
+
 
 
 
