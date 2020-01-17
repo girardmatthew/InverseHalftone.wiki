@@ -73,24 +73,32 @@ $ mkdir Experiment4
 Then go into each directory and link to their respective directory, for instance:
 
 $cd /home/mbgi222/Experiment1
+
 $ln -s /project/dllau_uksr/mbgi222/myconda .conda
+
 $ln -s /project/dllau_uksr/mbgi222/InverseHalftoneExp1 .InverseHalftoneExp1
 
 $cd /home/mbgi222/Experiment1
+
 $ln -s /project/dllau_uksr/mbgi222/myconda .conda
+
 $ln -s /project/dllau_uksr/mbgi222/InverseHalftoneExp2 .InverseHalftoneExp2
 
 $cd /home/mbgi222/Experiment3
+
 $ln -s /project/dllau_uksr/mbgi222/myconda .conda
+
 $ln -s /project/dllau_uksr/mbgi222/InverseHalftoneExp2 .InverseHalftoneExp3
 
 $cd /home/mbgi222/Experiment4
+
 $ln -s /project/dllau_uksr/mbgi222/myconda .conda
+
 $ln -s /project/dllau_uksr/mbgi222/InverseHalftoneExp2 .InverseHalftoneExp4
 
 The only difference will be you will use the directories you just created in the 8th step.
 
-**14th**) 
+**14th**) Move the InverseHalftone algorithm setup from here.
 
 
 
