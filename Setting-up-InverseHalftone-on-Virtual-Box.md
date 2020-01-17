@@ -36,6 +36,7 @@ $ bash Anaconda3-2019.10-Linux-x86_64.sh
 **6th**) Type the following commands in order:
 
 $ cd ~
+
 $ source .bashrc
 
 **7th**) Close terminal and open it.
@@ -51,20 +52,25 @@ $ sudo apt install curl
 **10th**) Install pip using the following 2 commands
 
 $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+
 $ python3 get-pip.py
 
 **11th**) Install modules (this can be done using conda as well, but to be thorough let’s install in python3 and also get a few modules via conda) using following command.
+
 $ python3 -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose tensorflow Pillow
 
 **12th**) Let’s make sure some things are installed using conda. Run the following commands.
 
 $ conda install spyder
+
 $ conda install pysocks
+
 $ conda install tensorflow
 
 **13th**) Run the following commands to setup tensorflow environment. This also may not be needed at this point, but it’s better to make sure all modules are subsequently to the dated versions this algorithm runs in. The InverseHalftone algorithm was written before tensorflow 2 (TODO: Update code to work in newest Anaconda libraries):
 
 $ conda env create -f tensorflow.yml
+
 $ conda activate tensorflow (will see tensorflow pop up in terminal)
 
 **14th**) Navigate to your python3.6 numpy library and open up format.py. For instance my format.py file is located at:
@@ -81,18 +87,23 @@ allow_pickle = True
 **17th**) Open up the following 2 files:
 
 /home/matthew/InverseHalftone/Train_mode/main.py
+
 /home/matthew/InverseHalftone/Test_mode/main.py
+
 (matthew will be different for you, and should be replaced with your username)
 
 **18th**) For main.py in Train_mode directory go to the following lines and replace the directory username or directory with the proper location.
 
 57  vgg19_api = VGG19("/home/matthew/InverseHalftone/Train_mode/vgg19.npy")
+
 244  train_list = gen_list('/home/matthew/InverseHalftone/Train_mode/input/train/')
+
 255  val_list = gen_list('/home/matthew/InverseHalftone/Train_mode/input/val/')
 
 **19th**) For main.py in Test_mode directory go to the following lines and replace the directory username or directory with the proper location.
 
 58  vgg19_api = VGG19("/home/matthew/InverseHalftone/Test_mode/vgg19.npy")
+
 248  train_list = gen_list('/home/matthew/InverseHalftone/Train_mode/input/train/')
 
 **20th**) You can run by either going to the Train_mode or Test_mode directory and using the following command:
