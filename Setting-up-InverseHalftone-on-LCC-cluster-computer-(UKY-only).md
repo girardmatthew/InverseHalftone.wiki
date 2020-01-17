@@ -102,7 +102,7 @@ The only difference will be you will use the directories you just created in the
 
 **15th**) If you're unsure how to use WinSCP then you skipped the 3rd step. You'll need to know how to use that. Boot up WinSCP, sign on to your LCC account at lcc.uky.edu on port 22 after signing in to the UKY vpn using Cisco, on your PC side navigate to your InverseHalftone transferring folder, and on the cluster side navigate to your project experiments (i.e. /project/dllau_uksr/mbgi222/InverseHalftoneExp1). 
 
-**16th**) Setup your experiments on the PC side. Move the pictures you want to train using the instructions here. Similarly fix the directory structure to match the cluster. That is update the following lines in main.py
+**16th**) After moving your experiments onto the cluster you will have to redo steps 9-24 from [here](https://github.com/GirardMatthew23/InverseHalftone/wiki/Setting-up-InverseHalftone-on-Virtual-Box).
 
 
 
