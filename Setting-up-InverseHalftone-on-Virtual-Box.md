@@ -95,7 +95,7 @@ allow_pickle = True
 
 (matthew will be different for you, and should be replaced with your username)
 
-**18th)** For main.py in Train_mode directory go to the following lines and ensure the existence and proper location of file vgg19.npy and directories input/train/ and input/val/.
+**18th)** For main.py in Train_mode directory go to the following lines and ensure the existence and proper location of file vgg19.npy and directories input/train/ and input/val/. VERY IMPORTANT NOTE!!! -> You will need to download a copy of vgg19.npy and then place the path to it within the argument VGG19().
 
 57 vgg19_api = VGG19("../vgg19.npy")
 
