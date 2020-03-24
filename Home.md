@@ -17,4 +17,6 @@ _This algorithm requires a very specific environment and is in the process of be
 
 7) Please use Spyder 3, this setup is tested on Spyder 3.
 
+8) Keep in mind the InverseHalftone algorithm was written before tensorflow 2, and the yamel file was created using tensorflow 1 so as times go by the versions of certain libraries within the file tensorflow.yml located in this repository might need to be updated if conda returns an error that it cannot locate them. (TODO: Update code to work in newest libraries)
+
 Click [here](https://github.com/GirardMatthew23/InverseHalftone/wiki/InverseHalftone-Setup) to start.
