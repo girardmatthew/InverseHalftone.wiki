@@ -54,7 +54,7 @@ $ conda install tensorflow
 
 $ conda env create -f tensorflow.yml
 
-$ conda activate tensorflow (will see tensorflow pop up in terminal)
+$ conda activate tensorflow (will see (tensorflow) replace (base) in terminal)
 
 **11th)** Install curl
 
