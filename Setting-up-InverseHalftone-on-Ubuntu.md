@@ -36,7 +36,7 @@ $ source .bashrc
 
 **7th)** Close terminal and open it.
 
-**8th)** If conda was initiated type the following command. You will see (base) on your prompt if you conda installed correctly.
+**8th)** If conda was initiated type the following command. You will see (base) on your prompt if conda was installed correctly.
 
 $ conda init
 
