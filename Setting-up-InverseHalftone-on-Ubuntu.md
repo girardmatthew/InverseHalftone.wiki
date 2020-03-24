@@ -60,7 +60,7 @@ $ conda activate tensorflow (will see (tensorflow) replace (base) in terminal)
 
 $ sudo apt install curl
 
-**12th)** Install pip using the following 2 commands
+**12th)** Install pip using the following 2 commands (If you already have 
 
 $ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 
@@ -70,8 +70,7 @@ $ python3 get-pip.py
 
 $ python3 -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose tensorflow Pillow
 
-
-**14th)** Open Spyder, run Train_mode/main.py (you will get this error: 
+**14th)** Open Spyder, run Train_mode/main.py you will get this error: 
 
 ValueError: Object arrays cannot be loaded when allow_pickle=False
 
