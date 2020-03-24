@@ -5,7 +5,7 @@ _This algorithm requires a very specific environment and is in the process of be
 
 1) Setup of this algorithm will require one traceback to fix. Spyder 3 installation is advisable to address this traceback. The flag allow_pickle must be set to true, but is located in a difficult to navigate to directory. After running main.py for the first time Spyder 3 will provide easy and immediate access to the file by providing a traceback link to it.
 
-2) VGG19.npy cannot be uploaded to github as the file size exceeds the maximum storage capacity for my github account. The inverse halftone algorithm cannot run without this file. VGG19.npy is a common starting model that can be googled for, but I can also send via e-mail. If you cannot locate then send me a message requesting the file at matthew.girard@uky.edu, and I will send it to you.
+2) VGG19.npy cannot be uploaded to github as the file size exceeds the maximum storage capacity for my github account. The inverse halftone algorithm cannot run without this file. VGG19.npy is a common starting model that can be googled for and found at https://github.com/tensorlayer/pretrained-models/blob/master/models/vgg19.npy, but I can also send via e-mail if this link dies. If you cannot locate then send me a message requesting the file at matthew.girard@uky.edu, and I will send it to you.
 
 3) Conda install of libraries (numpy, scipy, tensorflow, etc) is first done, then general install of libraries is done (numpy, scipy, tensorflow, etc) in order to work properly with Spyder 3. Best results have been achieved by doing a conda install and pip install in terminal.
 
