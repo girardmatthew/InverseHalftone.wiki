@@ -15,4 +15,6 @@ _This algorithm requires a very specific environment and is in the process of be
 
 6) The hyperparameters MUST be set and doublechecked before running or else an error will be generated or the deep learning algorithm will produce weird artifacts during verification.
 
+7) Please use Spyder 3, this setup is tested on Spyder 3.
+
 Click [here](https://github.com/GirardMatthew23/InverseHalftone/wiki/InverseHalftone-Setup) to start.
