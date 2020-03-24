@@ -50,7 +50,7 @@ $ conda install pysocks
 
 $ conda install tensorflow
 
-**10th)** Run the following commands to setup tensorflow environment. This also may not be needed at this point, but it’s better to make sure all modules are subsequently to the dated versions this algorithm runs in. The InverseHalftone algorithm was written before tensorflow 2 (TODO: Update code to work in newest libraries):
+**10th)** Navigated to the Train_mode or Test_mode folder where the tensorflow.yml file is located. Then run the following commands to setup the tensorflow environment:
 
 $ conda env create -f tensorflow.yml
 
