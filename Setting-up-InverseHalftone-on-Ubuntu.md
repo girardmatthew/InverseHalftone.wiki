@@ -22,7 +22,7 @@ b) Go to Downloads directory with the following command (or whichever directory 
 
 cd Downloads
 
-c) Run script you downloaded using bash (for example the following command worked with the Anaconda3 shell script I downloaded):
+c) Run the Anaconda 3 install script you just downloaded using bash (for example the following command worked with the Anaconda3 shell script I downloaded):
 
 $ bash Anaconda3-2019.10-Linux-x86_64.sh
 
